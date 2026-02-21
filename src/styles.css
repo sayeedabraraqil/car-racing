@@ -1,0 +1,14 @@
+body{
+margin:0;
+background:black;
+color:white;
+font-family:sans-serif;
+}
+
+.title{
+position:absolute;
+top:10px;
+left:50%;
+transform:translateX(-50%);
+z-index:10;
+}
